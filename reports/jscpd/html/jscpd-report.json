@@ -1,0 +1,334 @@
+{
+  "statistics": {
+    "detectionDate": "2025-11-17T13:44:49.958Z",
+    "formats": {
+      "typescript": {
+        "sources": {
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/views/AppView.ts": {
+            "lines": 252,
+            "tokens": 1188,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/types/index.ts": {
+            "lines": 54,
+            "tokens": 348,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/workout-engines.test.ts": {
+            "lines": 80,
+            "tokens": 675,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 114,
+            "percentage": 17.5,
+            "percentageTokens": 16.89,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/WorkoutEngineFactory.ts": {
+            "lines": 26,
+            "tokens": 183,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/WorkoutEngine.ts": {
+            "lines": 104,
+            "tokens": 618,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/TabataWorkoutEngine.ts": {
+            "lines": 33,
+            "tokens": 244,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/PyramideWorkoutEngine.ts": {
+            "lines": 49,
+            "tokens": 414,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/BaseWorkoutEngine.ts": {
+            "lines": 196,
+            "tokens": 1212,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/AmrapWorkoutEngine.ts": {
+            "lines": 36,
+            "tokens": 242,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/helpers/timeFormatter.ts": {
+            "lines": 37,
+            "tokens": 287,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 16,
+            "duplicatedTokens": 70,
+            "percentage": 43.24,
+            "percentageTokens": 24.39,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/helpers/timeFormatter.test.ts": {
+            "lines": 69,
+            "tokens": 277,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/data/WorkoutRepository.ts": {
+            "lines": 43,
+            "tokens": 269,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/controllers/AppController.ts": {
+            "lines": 167,
+            "tokens": 1269,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/main.ts": {
+            "lines": 7,
+            "tokens": 62,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 1153,
+          "tokens": 7288,
+          "sources": 14,
+          "clones": 2,
+          "duplicatedLines": 15,
+          "duplicatedTokens": 92,
+          "percentage": 1.3,
+          "percentageTokens": 1.26,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "css": {
+        "sources": {
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/styles/main.css": {
+            "lines": 222,
+            "tokens": 1189,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 222,
+          "tokens": 1189,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "markup": {
+        "sources": {
+          "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/index.html": {
+            "lines": 12,
+            "tokens": 126,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 12,
+          "tokens": 126,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 1387,
+      "tokens": 8603,
+      "sources": 16,
+      "clones": 2,
+      "duplicatedLines": 15,
+      "duplicatedTokens": 92,
+      "percentage": 1.08,
+      "percentageTokens": 1.07,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "typescript",
+      "lines": 8,
+      "fragment": "type: 'amrap'\n        } as any;\n\n        const engine = new AmrapWorkoutEngine();\n        engine.initialize(WorkoutMode.AMRAP, config);\n        const cycles = engine['cycles'];\n\n        // Premier tour : WORK 60, REST 30",
+      "tokens": 0,
+      "firstFile": {
+        "name": "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/workout-engines.test.ts",
+        "start": 62,
+        "end": 69,
+        "startLoc": {
+          "line": 62,
+          "column": 13,
+          "position": 529
+        },
+        "endLoc": {
+          "line": 69,
+          "column": 35,
+          "position": 586
+        }
+      },
+      "secondFile": {
+        "name": "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/models/workout-engines.test.ts",
+        "start": 11,
+        "end": 16,
+        "startLoc": {
+          "line": 11,
+          "column": 13,
+          "position": 105
+        },
+        "endLoc": {
+          "line": 16,
+          "column": 84,
+          "position": 160
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 9,
+      "fragment": "${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;\n}\n\n/**\n * Formate le temps restant avec un message contextuel\n * @param seconds - Le nombre de secondes restantes\n * @param isWorkPhase - Indique si c'est une phase de travail ou de repos\n * @returns Un message formaté (ex: \"Travail: 05:30\" ou \"Repos: 02:00\")\n */",
+      "tokens": 0,
+      "firstFile": {
+        "name": "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/helpers/timeFormatter.ts",
+        "start": 25,
+        "end": 33,
+        "startLoc": {
+          "line": 25,
+          "column": 2,
+          "position": 182
+        },
+        "endLoc": {
+          "line": 33,
+          "column": 4,
+          "position": 217
+        }
+      },
+      "secondFile": {
+        "name": "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/src/helpers/timeFormatter.ts",
+        "start": 21,
+        "end": 24,
+        "startLoc": {
+          "line": 21,
+          "column": 2,
+          "position": 139
+        },
+        "endLoc": {
+          "line": 24,
+          "column": 22,
+          "position": 176
+        }
+      }
+    }
+  ],
+  "filename": "/Users/dimitririvoire/Documents/dev/freelance/teach/tp-secu-code-sport/node_modules/@jscpd/html-reporter/dist/templates/main.pug"
+}

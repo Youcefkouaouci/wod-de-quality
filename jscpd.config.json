@@ -1,0 +1,26 @@
+{
+    "$schema": "https://raw.githubusercontent.com/kucherenko/jscpd/master/schemas/jscpd-schema.json",
+    "threshold": 30,
+    "minLines": 2,
+    "minTokens": 30,
+    "reporters": [
+        "console",
+        "html"
+    ],
+    "absolute": true,
+    "ignoreLiterals": true,
+    "ignoreCase": true,
+    "languages": [
+        "javascript",
+        "typescript"
+    ],
+    "path": [
+        "src"
+    ],
+    "exclude": [
+        "**/coverage/**",
+        "**/dist/**",
+        "**/node_modules/**"
+    ],
+    "output": "reports/jscpd"
+}
